@@ -1,0 +1,246 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+body{
+    margin: 0;
+}
+header{
+    position: fixed;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    margin-top: 10px;
+    width: 100%;
+    background-color: white;
+    height: 50px;
+    margin: 0;
+}
+.scroll{
+    cursor: pointer;
+    height: 100px;
+    width: 100px;
+    cursor: pointer;
+    color:black;
+    font-weight: 500;
+}
+
+/* ---------------------- */
+/* 🔥 Scroll Animation CSS */
+/* ---------------------- */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+/* ---------------------- */
+
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    margin-top: -30px;
+    gap: 2em;
+}
+.hero img{
+    min-width: 400px;
+}
+.hero-text{
+    width: 60%;
+}
+.hero-text h1{
+    font-size: clamp(24px, 4.5vw, 60px);
+}
+.hero-text p{
+    font-size:20px;
+}
+h2{
+    text-align: center;
+}
+.boxes-services{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 100px;
+}
+.services h2{
+    margin-top: 20px;
+}
+.services p{
+    width: 50%;
+    text-align: center;
+    margin: 0 auto;
+}
+.box-services h3{
+    font-size: 25px;
+
+}
+.box-services{
+    text-align: center;
+    width: 600px;
+    /* margin-top: 30px; */
+}
+.box-services img{
+    width: 70px;
+}
+.choose-us{
+    margin-top: 150px;
+}
+.first-section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+
+}
+.img{
+    width: 500px;
+}
+img{
+    width: 100%;
+}
+.text{
+    width: 35%;
+}
+.second-section{
+    flex-direction: row-reverse;
+}
+h2{
+    font-size: 30px;
+}
+h3{
+    font-weight: 600;
+}
+@media(max-width:700px){
+    .img{
+        width: 300px;
+    }
+    .first-section{
+        flex-direction: column;
+    }
+    .text{
+        width: 80%;
+        text-align: center;
+    }
+}
+@media(max-width:875px){
+    .hero{
+        flex-direction: column-reverse;
+    }
+    .hero-text{
+        width: 80%;
+        margin-top: -100px;
+        text-align: center;
+    }
+    .hero-text p{
+        font-size: 16px;
+    }
+}
+.about-us{
+    margin-top: 100px;
+}
+.box{
+    width: 50%;
+    margin: 0 auto;
+    padding: 1em 2em 0 2em;
+    border: 1px solid black;
+    border-radius: 1em;
+}
+.box img{
+    width: 60px;
+    float: left;
+    margin-right: 20px;
+}
+.call-action{
+    margin-top: 50px;
+}
+.call-action{
+    text-align: center;
+}
+a{
+    display: inline-block;
+    margin: 0 auto;
+    border: 0;
+    background-color: black;
+    color: white;
+    padding: 1em 2em;
+    border-radius: 1em;
+    font-size: 16px;
+    font-weight: 400;
+}
+footer{
+    background-color: black;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 100px;
+    padding-bottom: 30px;
+}
+footer img{
+    width: 70px;
+    margin-top: 20px;
+}
+.contact-us>h3{
+    color: white;
+    font-size: 16px;
+}
+.contact-us>p{
+    color: white;
+}
+.footer-content{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+ul{
+    display: flex;
+    gap: 20px;
+}
+li{
+    color: white;
+    list-style-type: none;
+    font-size: 16px;
+    margin: 16px 0;
+    cursor: pointer;
+}
+
+.sections{
+    align-self: center;
+}
+@media(max-width:650px)
+{
+    .footer-content{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    ul{
+        padding: 0;
+    }
+}
+@media (max-width:400px){
+    .hero img{
+        min-width: 300px;
+    }
+    .box{
+        width: 80%;
+    }
+    .box img{
+        display: none;
+    }
+}
